@@ -26,7 +26,7 @@
 
 Publishing runs on every tag (enabled by the editor on 2026-10-23, first release `v0.8.0b1`):
 - PyPI (`skillpact`): trusted publishing (OIDC) through a pending publisher on pypi.org (account → Publishing): project `skillpact`, owner `kajisho5`, repository `skillpact`, workflow `release.yml`, environment `pypi`. No token is stored.
-- npm (`skillpact`): trusted publishing can only be configured on an existing package, so the first version is published with the repository secret `NPM_TOKEN`. After that, add the trusted publisher in the package settings (repository `kajisho5/skillpact`, workflow `release.yml`, environment `npm`), remove `NODE_AUTH_TOKEN` from `release.yml` and delete the secret.
+- npm (`skillpact`): trusted publishing (OIDC) through a trusted publisher in the package settings on npmjs.com: owner `kajisho5`, repository `skillpact`, workflow `release.yml`, environment `npm`. No token is stored. (The first versions were published with the repository secret `NPM_TOKEN`, since trusted publishing can only be configured on an existing package.)
 - Pre-releases go to npm under the `next` tag; GitHub marks them as pre-releases.
 
 ## Registries
